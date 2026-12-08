@@ -1,0 +1,47 @@
+# Unity
+/unity/[Ll]ibrary/
+/unity/[Tt]emp/
+/unity/[Oo]bj/
+/unity/[Bb]uild/
+/unity/[Bb]uilds/
+/unity/[Ll]ogs/
+/unity/[Uu]ser[Ss]ettings/
+/unity/[Mm]emoryCaptures/
+/unity/Exports/
+*.csproj
+*.sln
+*.unitypackage
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# MATLAB
+*.asv
+*.m~
+*.autosave
+*.mlproj.bak
+slprj/
+/matlab/**/Results/
+/matlab/**/Exports/
+
+# Editors and operating systems
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.keystore
+*.ulf
+*.alf
+license.lic
+.claude/

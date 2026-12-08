@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it together with the paper it builds on."
+title: "RIS drone localization: MATLAB model and Unity simulator"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Mohamed
+    given-names: Nagy
+references:
+  - type: article
+    title: "RIS-Enabled Self-Localization with FMCW Radar"
+    authors:
+      - {family-names: Kim, given-names: H.}
+      - {family-names: Amani, given-names: N.}
+      - {family-names: Keskin, given-names: M. F.}
+      - {family-names: He, given-names: Z. S.}
+      - {family-names: Gil, given-names: J.}
+      - {family-names: Seco-Granados, given-names: G.}
+      - {family-names: Wymeersch, given-names: H.}
+    year: 2025
+    url: "https://arxiv.org/abs/2503.21021"

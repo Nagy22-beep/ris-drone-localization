@@ -1,0 +1,14 @@
+{
+    "name": "RIS.Bridge",
+    "rootNamespace": "RIS.Bridge",
+    "references": ["RIS.Core"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

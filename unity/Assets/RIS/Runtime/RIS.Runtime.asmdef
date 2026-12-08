@@ -1,0 +1,14 @@
+{
+    "name": "RIS.Runtime",
+    "rootNamespace": "RIS.Runtime",
+    "references": ["RIS.Core", "RIS.Bridge"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

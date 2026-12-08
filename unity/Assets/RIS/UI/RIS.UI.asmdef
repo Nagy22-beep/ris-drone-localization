@@ -1,0 +1,14 @@
+{
+    "name": "RIS.UI",
+    "rootNamespace": "RIS.UI",
+    "references": ["RIS.Core", "RIS.Bridge", "RIS.Runtime", "RIS.Scenarios", "Unity.TextMeshPro", "UnityEngine.UI"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

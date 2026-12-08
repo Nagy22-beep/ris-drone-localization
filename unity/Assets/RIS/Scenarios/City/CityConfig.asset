@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e208c9e8c72069c4db3dfcfb85a20ff2, type: 3}
+  m_Name: CityConfig
+  m_EditorClassIdentifier: 
+  SizeX: 240
+  SizeY: 60
+  StreetWidth: 20
+  SidewalkWidth: 3.5
+  KerbHeight: 0.15
+  Street1Y: 20
+  Street2Y: 40
+  CorridorWidth: 8
+  CorridorFrom: 12
+  CorridorTo: 20
+  MinHeight: 25
+  MaxHeight: 60
+  MaxSlenderness: 4
+  LotWidth: 16
+  FloorHeight: 3.5
+  GlassShare: 0.4
+  BalconyShare: 0.6
+  BalconyDepth: 1.4
+  TerraceDepth: 4
+  TerraceHeight: 15
+  LandmarkWidth: 22
+  PodiumDepth: 14
+  HubRoof: 9
+  ClinicRoof: 12
+  PadSize: 6
+  SiteWidth: 20
+  CraneArmHeight: 17
+  CraneArmGap: 2
+  LampHeight: 8
+  LampSpacing: 20
+  CanyonHeight: 35
+  Seed: 150
